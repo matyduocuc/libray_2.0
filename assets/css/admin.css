@@ -1,0 +1,53 @@
+/*
+===============================================================================
+Estilos del Panel de Administración (extraídos de admin.html)
+- Paleta y ajustes visuales básicos
+- Mejoras de tablas y formularios
+===============================================================================
+*/
+:root {
+  --admin-primary: #1f2d3d;   /* Primario oscuro (header) */
+  --admin-accent: #0d6efd;    /* Acento (acciones principales) */
+  --admin-success: #198754;   /* Verde (éxito) */
+  --admin-danger: #dc3545;    /* Rojo (peligro / rechazo) */
+  --admin-warning: #ffc107;   /* Amarillo (pendiente) */
+  --admin-bg: #f5f7fa;        /* Fondo suave */
+}
+
+body {
+  background: var(--admin-bg);
+}
+
+/* Header del panel */
+.admin-header {
+  background: linear-gradient(135deg, var(--admin-primary), #34495e);
+  color: #fff;
+  border-bottom: 4px solid var(--admin-accent);
+}
+
+/* Tabla con scroll horizontal en pantallas pequeñas */
+.table-responsive {
+  overflow-x: auto;
+}
+
+/* Botones pequeños en tablas */
+.table .btn {
+  padding: 0.25rem 0.5rem;
+  font-size: 0.875rem;
+}
+
+/* Separadores visuales entre secciones */
+section.tab-pane h3 {
+  margin-top: 1rem;
+}
+
+/* Estado de préstamo (chips/badges) */
+.badge-status {
+  font-size: 0.85rem;
+}
+
+/* Bloque de acceso centrado */
+.access-wrapper {
+  max-width: 520px;
+  margin: 0 auto;
+}
